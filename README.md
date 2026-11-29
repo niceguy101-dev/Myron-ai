@@ -1,5 +1,9 @@
 # Myrion AI — Experiment 1
 
+**Early learning experiment · NLP inference benchmarking · Python/PyTorch**
+
+**Explore:** [Original Jupyter notebook](Myrion_AI_Experiment_1.ipynb) · [Dependencies](requirements.txt) · [Recorded results](#recorded-results-from-the-notebook)
+
 An **early exploratory AI performance experiment**, shared as part of my learning and development in machine learning systems.
 
 This Jupyter notebook uses an existing pretrained **DistilBERT sentiment-classification model** (from Hugging Face Transformers) to investigate CPU inference, batch size, latency, throughput, and process memory use.
